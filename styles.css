@@ -326,7 +326,7 @@ button {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 230px;
+  grid-template-columns: minmax(0, 1fr) 255px;
   gap: 36px;
   align-items: start;
 }
@@ -428,7 +428,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center center;
 }
 
 .portrait-caption {
@@ -713,7 +713,8 @@ button {
   margin-bottom: 10px;
 }
 
-.work-featured-body h3 {
+.work-featured-body h3,
+.work-featured-body h4 {
   margin: 0 0 10px;
   font-family: var(--font-heading);
   font-size: 1.25rem;
@@ -843,6 +844,10 @@ button {
 .subsection-link:hover {
   background: var(--bg-tint);
   border-color: var(--oak);
+}
+
+.work-featured--project .work-photo-btn {
+  aspect-ratio: 4 / 3.4;
 }
 
 .work-grid--project .work-card .work-photo-btn {
@@ -1657,7 +1662,8 @@ a.contact-row-value:hover {
     padding: 10pt 12pt;
   }
 
-  .work-featured-body h3 {
+  .work-featured-body h3,
+  .work-featured-body h4 {
     font-size: 10.5pt;
     margin-bottom: 5pt;
   }
@@ -1714,9 +1720,17 @@ a.contact-row-value:hover {
     break-before: page;
   }
 
+  .project-subsection .work-featured {
+    margin-bottom: 7pt;
+  }
+
+  .work-featured--project .work-photo-btn {
+    aspect-ratio: 4 / 3;
+  }
+
   .project-intro {
-    font-size: 8.6pt;
-    margin-bottom: 4pt;
+    font-size: 8.5pt;
+    margin-bottom: 2pt;
   }
 
   .subsection-link {
@@ -1727,7 +1741,7 @@ a.contact-row-value:hover {
   }
 
   .work-grid--project .work-card .work-photo-btn {
-    aspect-ratio: 4 / 3.3;
+    aspect-ratio: 16 / 10;
   }
 
   #erfaring {
