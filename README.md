@@ -20,7 +20,7 @@ En hurtig, ren og mobilvenlig CV-hjemmeside til ansøgning om læreplads som **b
 
 Alle billeder ligger i skarp web-opløsning i `images/` (uden EXIF/GPS-data):
 
-- `images/portrait.jpg` — Portrætbillede på værkstedet ved siden af sofabordet spændt op i tvinger
+- `images/portrait-sofabord.jpg` — Portrætbillede på værkstedet ved siden af sofabordet spændt op i tvinger
 - `images/vaerksted-doer.jpg` — Opbygning & tilpasning på værkstedet (sortmalet lamel- og dørkonstruktion)
 - `images/reoler-trae.jpg` — Reoler i træ med korkbagplade under samling
 - `images/reol-faerdig.jpg` — Færdig egetræsreol monteret på væg
