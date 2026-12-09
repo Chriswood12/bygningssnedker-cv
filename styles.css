@@ -797,7 +797,8 @@ button {
   color: var(--ink-secondary);
 }
 
-/* Videoklip fra værkstedet (9:16 vertikal afspiller uden sorte kanter) */
+/* Udvalgt værkstedsprojekt (Sofabord · 3xR) */
+.project-subsection,
 .video-subsection {
   margin-top: 32px;
   padding-top: 24px;
@@ -808,7 +809,7 @@ button {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  gap: 16px;
   margin-bottom: 16px;
 }
 
@@ -818,6 +819,34 @@ button {
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--ink-primary);
+}
+
+.project-intro {
+  margin: 6px 0 0;
+  max-width: 64ch;
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+}
+
+.subsection-link {
+  flex-shrink: 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--oak-dark);
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  transition: background-color var(--transition), border-color var(--transition);
+}
+
+.subsection-link:hover {
+  background: var(--bg-tint);
+  border-color: var(--oak);
+}
+
+.work-grid--project .work-card .work-photo-btn {
+  aspect-ratio: 4 / 3.4;
 }
 
 .video-grid {
@@ -1676,6 +1705,29 @@ a.contact-row-value:hover {
 
   .work-card-body p {
     font-size: 7.7pt;
+  }
+
+  .project-subsection {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    break-before: page;
+  }
+
+  .project-intro {
+    font-size: 8.6pt;
+    margin-bottom: 4pt;
+  }
+
+  .subsection-link {
+    border: 0;
+    padding: 0;
+    font-size: 8.2pt;
+    color: #555;
+  }
+
+  .work-grid--project .work-card .work-photo-btn {
+    aspect-ratio: 4 / 3.3;
   }
 
   #erfaring {
