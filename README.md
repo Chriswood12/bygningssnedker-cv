@@ -24,7 +24,7 @@ Alle billeder ligger i skarp web-opløsning i `images/` (uden EXIF/GPS-data):
 - `images/vaerksted-doer.jpg` — Opbygning & tilpasning på værkstedet (sortmalet lamel- og dørkonstruktion)
 - `images/reoler-trae.jpg` — Reoler i træ med korkbagplade under samling
 - `images/reol-faerdig.jpg` — Færdig egetræsreol monteret på væg
-- `images/limning-opspaending.jpg` — Limning & opspænding i massivtræ på samlebordet
+- `images/limning-opspaending.jpg` — Stavlimning af endetræsskærebræt med korpus- og skruetvinger på samlebordet
 - `images/lamel-opspaending.jpg` — Lamelarbejde & opspænding ved høvlebænken
 - `images/montage-fuge.jpg` — Montage- & fugearbejde ved trægulv, fodpaneler og fransk glasdør
 - `images/sofabord-faerdig.jpg`, `sofabord-proevesamling.jpg`, `sofabord-samlinger.jpg`, `sofabord-stel.jpg`, `sofabord-bakker.jpg` — Billeder fra sofabordsprojektet **3xR** i europæisk hvideg og linoleum (færdigt resultat + proces)
